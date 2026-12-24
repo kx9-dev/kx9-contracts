@@ -42,7 +42,7 @@
     "deploy:chain": "node scripts/deploy.mjs"
   },
   "devDependencies": {
-    "ethers": "6.17.0",
+    "ethers": "6.18.0",
     "solc": "0.8.24",
     "@foundry-rs/anvil": "1.7.1"
   },
